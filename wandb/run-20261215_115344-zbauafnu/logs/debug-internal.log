@@ -1,0 +1,13 @@
+{"time":"2026-12-15T11:53:44.659003806+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.2"}
+{"time":"2026-12-15T11:53:45.188258882+05:30","level":"INFO","msg":"stream: created new stream","id":"zbauafnu"}
+{"time":"2026-12-15T11:53:45.192869436+05:30","level":"INFO","msg":"handler: started","stream_id":"zbauafnu"}
+{"time":"2026-12-15T11:53:45.193017365+05:30","level":"INFO","msg":"stream: started","id":"zbauafnu"}
+{"time":"2026-12-15T11:53:45.193063491+05:30","level":"INFO","msg":"writer: started","stream_id":"zbauafnu"}
+{"time":"2026-12-15T11:53:45.193070402+05:30","level":"INFO","msg":"sender: started","stream_id":"zbauafnu"}
+{"time":"2026-12-15T11:53:45.721336418+05:30","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-12-15T12:00:59.739988497+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-12-15T12:01:00.490342285+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-12-15T12:01:00.500518214+05:30","level":"INFO","msg":"stream: closing","id":"zbauafnu"}
+{"time":"2026-12-15T12:01:00.500538796+05:30","level":"INFO","msg":"handler: closed","stream_id":"zbauafnu"}
+{"time":"2026-12-15T12:01:00.500624526+05:30","level":"INFO","msg":"sender: closed","stream_id":"zbauafnu"}
+{"time":"2026-12-15T12:01:00.500636374+05:30","level":"INFO","msg":"stream: closed","id":"zbauafnu"}

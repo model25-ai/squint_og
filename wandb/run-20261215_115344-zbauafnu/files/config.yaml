@@ -1,0 +1,197 @@
+_wandb:
+    value:
+        cli_version: 0.24.2
+        code_path: code/Downloads/squint_og/train_squint.py
+        e:
+            zj961hncoes2797lnlt8nrfhjtjqixz0:
+                args:
+                    - --env_id=SO101LiftCube-v1
+                    - --track
+                    - --wandb_entity=MMP015203-T15
+                codePath: Downloads/squint_og/train_squint.py
+                codePathLocal: train_squint.py
+                cpu_count: 24
+                cpu_count_logical: 32
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "1966737727488"
+                        used: "195868205056"
+                email: rah4pi@gmail.com
+                executable: /home/rakshita/miniconda3/envs/squint/bin/python
+                gpu: NVIDIA GeForce RTX 5090
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Blackwell
+                      cudaCores: 21760
+                      memoryTotal: "34190917632"
+                      name: NVIDIA GeForce RTX 5090
+                      uuid: GPU-0dbdc22b-445e-12de-6eb2-af0dcacf13de
+                host: simulation-machine
+                memory:
+                    total: "67101630464"
+                os: Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+                program: /home/rakshita/Downloads/squint_og/train_squint.py
+                python: CPython 3.10.21
+                root: /home/rakshita/Downloads/squint_og
+                startedAt: "2026-12-15T06:23:44.387621Z"
+                writerId: zj961hncoes2797lnlt8nrfhjtjqixz0
+        m: []
+        python_version: 3.10.21
+        t:
+            "1":
+                - 1
+                - 41
+                - 49
+                - 105
+            "2":
+                - 1
+                - 41
+                - 49
+                - 105
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+                - 61
+            "4": 3.10.21
+            "5": 0.24.2
+            "12": 0.24.2
+            "13": linux-x86_64
+agent_name:
+    value: squint
+alpha:
+    value: 0.2
+alpha_lr:
+    value: 0.0003
+apply_jitter:
+    value: true
+autotune:
+    value: true
+batch_size:
+    value: 512
+bootstrap_at_done:
+    value: always
+buffer_size:
+    value: 1000000
+capture_video:
+    value: true
+checkpoint:
+    value: null
+compile:
+    value: true
+control_mode:
+    value: null
+cuda:
+    value: true
+cudagraphs:
+    value: true
+env_cfg:
+    value:
+        domain_randomization: true
+        env_horizon: 50
+        env_id: SO101LiftCube-v1
+        num_envs: 1024
+        obs_mode: rgb+segmentation
+        partial_reset: false
+        render_mode: all
+        reward_mode: normalized_dense
+        sensor_configs:
+            height: 128
+            width: 128
+        sim_backend: gpu
+env_domain_randomization:
+    value: true
+env_id:
+    value: SO101LiftCube-v1
+eval_env_cfg:
+    value:
+        domain_randomization: true
+        env_horizon: 50
+        env_id: SO101LiftCube-v1
+        human_render_camera_configs:
+            height: 128
+            shader_pack: default
+            width: 128
+        num_envs: 16
+        obs_mode: rgb+segmentation
+        partial_reset: false
+        render_mode: all
+        reward_mode: normalized_dense
+        sensor_configs:
+            height: 128
+            width: 128
+        sim_backend: gpu
+eval_freq:
+    value: 100000
+eval_partial_reset:
+    value: false
+eval_reconfiguration_freq:
+    value: 1
+evaluate:
+    value: false
+exp_name:
+    value: baseline
+gamma:
+    value: 0.9
+image_size:
+    value: 16
+learning_starts:
+    value: 5000
+num_atoms:
+    value: 101
+num_envs:
+    value: 1024
+num_eval_envs:
+    value: 16
+num_q:
+    value: 2
+num_total_iterations:
+    value: 1464
+num_updates:
+    value: 256
+obs_mode:
+    value: rgb+segmentation
+partial_reset:
+    value: false
+policy_frequency:
+    value: 4
+policy_lr:
+    value: 0.0003
+q_lr:
+    value: 0.0003
+reconfiguration_freq:
+    value: null
+render_mode:
+    value: all
+render_size:
+    value: 128
+save_model:
+    value: true
+save_train_video_freq:
+    value: null
+save_trajectory:
+    value: false
+seed:
+    value: 1
+target_network_frequency:
+    value: 1
+tau:
+    value: 0.01
+torch_deterministic:
+    value: true
+total_timesteps:
+    value: 1500000
+track:
+    value: true
+v_max:
+    value: 20
+v_min:
+    value: -20
+wandb_entity:
+    value: MMP015203-T15
+wandb_group:
+    value: SQUINT
+wandb_project_name:
+    value: maniskill-so101

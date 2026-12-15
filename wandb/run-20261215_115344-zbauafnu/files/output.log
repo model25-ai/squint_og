@@ -1,0 +1,103 @@
+-----------------------
+Args(exp_name='baseline', agent_name='squint', seed=1, torch_deterministic=True, cuda=True, track=True, wandb_entity='MMP015203-T15', wandb_project_name='maniskill-so101', wandb_group='SQUINT', capture_video=True, save_trajectory=False, save_model=True, evaluate=False, checkpoint=None, env_id='SO101LiftCube-v1', env_domain_randomization=True, num_envs=1024, num_eval_envs=16, partial_reset=False, eval_partial_reset=False, reconfiguration_freq=None, eval_reconfiguration_freq=1, eval_freq=100000, save_train_video_freq=None, control_mode=None, obs_mode='rgb+segmentation', render_mode='all', render_size=128, image_size=16, apply_jitter=True, total_timesteps=1500000, buffer_size=1000000, batch_size=512, num_updates=256, learning_starts=5000, policy_lr=0.0003, q_lr=0.0003, alpha_lr=0.0003, policy_frequency=4, target_network_frequency=1, alpha=0.2, autotune=True, bootstrap_at_done='always', gamma=0.9, tau=0.01, num_q=2, num_atoms=101, v_min=-20.0, v_max=20.0, compile=True, cudagraphs=True, num_total_iterations=1464)
+-----------------------
+Squint
+-----------------------
+CNNEncoder(
+  (conv): Sequential(
+    (0): Conv2d(3, 32, kernel_size=(4, 4), stride=(2, 2))
+    (1): ReLU()
+    (2): Conv2d(32, 64, kernel_size=(4, 4), stride=(1, 1))
+    (3): ReLU()
+    (4): Flatten(start_dim=1, end_dim=-1)
+  )
+)
+Actor(
+  (proj): Projection(
+    (rgb_proj): Sequential(
+      (0): Linear(in_features=1024, out_features=50, bias=True)
+      (1): LayerNorm((50,), eps=1e-05, elementwise_affine=True)
+      (2): Tanh()
+    )
+    (state_proj): Sequential(
+      (0): Linear(in_features=12, out_features=256, bias=True)
+      (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (2): ReLU()
+    )
+  )
+  (fc): Sequential(
+    (0): Linear(in_features=306, out_features=256, bias=True)
+    (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (2): ReLU()
+    (3): Linear(in_features=256, out_features=256, bias=True)
+    (4): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (5): ReLU()
+    (6): Linear(in_features=256, out_features=256, bias=True)
+    (7): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (8): ReLU()
+  )
+  (fc_mean): Linear(in_features=256, out_features=6, bias=True)
+  (fc_logstd): Linear(in_features=256, out_features=6, bias=True)
+)
+Critic(
+  (proj): Projection(
+  (rgb_proj): Sequential(
+    (0): Linear(in_features=1024, out_features=50, bias=True)
+    (1): LayerNorm((50,), eps=1e-05, elementwise_affine=True)
+    (2): Tanh()
+  )
+  (state_proj): Sequential(
+    (0): Linear(in_features=12, out_features=256, bias=True)
+    (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (2): ReLU()
+  )
+)
+  (q0): Sequential(
+  (0): Linear(in_features=312, out_features=512, bias=True)
+  (1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (2): ReLU()
+  (3): Linear(in_features=512, out_features=512, bias=True)
+  (4): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (5): ReLU()
+  (6): Linear(in_features=512, out_features=512, bias=True)
+  (7): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (8): ReLU()
+  (9): Linear(in_features=512, out_features=101, bias=True)
+)
+  (q1): Sequential(
+  (0): Linear(in_features=312, out_features=512, bias=True)
+  (1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (2): ReLU()
+  (3): Linear(in_features=512, out_features=512, bias=True)
+  (4): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (5): ReLU()
+  (6): Linear(in_features=512, out_features=512, bias=True)
+  (7): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+  (8): ReLU()
+  (9): Linear(in_features=512, out_features=101, bias=True)
+)
+)
+Task: SO101LiftCube-v1, Control mode: pd_joint_target_delta_pos
+Observations: (16, 16, 3), State: 12, Actions: 6
+Buffer memory required: 1.55 GB
+Device: cuda
+-----------------------
+success_at_end: 0.94, success_once: 0.94, return: 34.66: : 1501184it [07:03, 1015.96it/s]                                                
+Step 0: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 100352: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 200704: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 300032: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 400384: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 500736: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 600064: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 700416: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 800768: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 900096: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 1000448: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 1100800: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 1200128: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 1300480: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 1400832: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Step 1500160: model checkpoint saved to /home/rakshita/Downloads/squint_og/runs/baseline/ckpt.pt
+Uploaded checkpoint model_squint_SO101LiftCube-v1_1 to wandb
+Finishing logger...

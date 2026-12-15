@@ -1,0 +1,24 @@
+2026-12-15 11:53:44,393 INFO    MainThread:485825 [wandb_setup.py:_flush():81] Current SDK version is 0.24.2
+2026-12-15 11:53:44,393 INFO    MainThread:485825 [wandb_setup.py:_flush():81] Configure stats pid to 485825
+2026-12-15 11:53:44,393 INFO    MainThread:485825 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-15 11:53:44,394 INFO    MainThread:485825 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/rakshita/Downloads/squint_og/wandb/run-20261215_115344-zbauafnu/logs/debug.log
+2026-12-15 11:53:44,394 INFO    MainThread:485825 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/rakshita/Downloads/squint_og/wandb/run-20261215_115344-zbauafnu/logs/debug-internal.log
+2026-12-15 11:53:44,394 INFO    MainThread:485825 [wandb_init.py:init():844] calling init triggers
+2026-12-15 11:53:44,394 INFO    MainThread:485825 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'exp_name': 'baseline', 'agent_name': 'squint', 'seed': 1, 'torch_deterministic': True, 'cuda': True, 'track': True, 'wandb_entity': 'MMP015203-T15', 'wandb_project_name': 'maniskill-so101', 'wandb_group': 'SQUINT', 'capture_video': True, 'save_trajectory': False, 'save_model': True, 'evaluate': False, 'checkpoint': None, 'env_id': 'SO101LiftCube-v1', 'env_domain_randomization': True, 'num_envs': 1024, 'num_eval_envs': 16, 'partial_reset': False, 'eval_partial_reset': False, 'reconfiguration_freq': None, 'eval_reconfiguration_freq': 1, 'eval_freq': 100000, 'save_train_video_freq': None, 'control_mode': None, 'obs_mode': 'rgb+segmentation', 'render_mode': 'all', 'render_size': 128, 'image_size': 16, 'apply_jitter': True, 'total_timesteps': 1500000, 'buffer_size': 1000000, 'batch_size': 512, 'num_updates': 256, 'learning_starts': 5000, 'policy_lr': 0.0003, 'q_lr': 0.0003, 'alpha_lr': 0.0003, 'policy_frequency': 4, 'target_network_frequency': 1, 'alpha': 0.2, 'autotune': True, 'bootstrap_at_done': 'always', 'gamma': 0.9, 'tau': 0.01, 'num_q': 2, 'num_atoms': 101, 'v_min': -20.0, 'v_max': 20.0, 'compile': True, 'cudagraphs': True, 'num_total_iterations': 1464, 'env_cfg': {'obs_mode': 'rgb+segmentation', 'render_mode': 'all', 'sim_backend': 'gpu', 'sensor_configs': {'width': 128, 'height': 128}, 'domain_randomization': True, 'num_envs': 1024, 'env_id': 'SO101LiftCube-v1', 'reward_mode': 'normalized_dense', 'env_horizon': 50, 'partial_reset': False}, 'eval_env_cfg': {'obs_mode': 'rgb+segmentation', 'render_mode': 'all', 'sim_backend': 'gpu', 'sensor_configs': {'width': 128, 'height': 128}, 'human_render_camera_configs': {'shader_pack': 'default', 'width': 128, 'height': 128}, 'domain_randomization': True, 'num_envs': 16, 'env_id': 'SO101LiftCube-v1', 'reward_mode': 'normalized_dense', 'env_horizon': 50, 'partial_reset': False}, '_wandb': {'code_path': 'code/Downloads/squint_og/train_squint.py'}}
+2026-12-15 11:53:44,395 INFO    MainThread:485825 [wandb_init.py:init():892] starting backend
+2026-12-15 11:53:44,643 INFO    MainThread:485825 [wandb_init.py:init():895] sending inform_init request
+2026-12-15 11:53:44,652 INFO    MainThread:485825 [wandb_init.py:init():903] backend started and connected
+2026-12-15 11:53:44,656 INFO    MainThread:485825 [wandb_init.py:init():973] updated telemetry
+2026-12-15 11:53:44,659 INFO    MainThread:485825 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-12-15 11:53:45,714 INFO    MainThread:485825 [wandb_init.py:init():1042] starting run threads in backend
+2026-12-15 11:53:45,834 INFO    MainThread:485825 [wandb_run.py:_console_start():2529] atexit reg
+2026-12-15 11:53:45,834 INFO    MainThread:485825 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-12-15 11:53:45,834 INFO    MainThread:485825 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-12-15 11:53:45,834 INFO    MainThread:485825 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-12-15 11:53:45,835 INFO    MainThread:485825 [wandb_init.py:init():1082] run started, returning control to user process
+2026-12-15 12:00:58,448 INFO    MainThread:485825 [wandb_run.py:_finish():2295] finishing run MMP015203-T15/maniskill-so101/zbauafnu
+2026-12-15 12:00:58,449 INFO    MainThread:485825 [wandb_run.py:_atexit_cleanup():2494] got exitcode: 0
+2026-12-15 12:00:58,450 INFO    MainThread:485825 [wandb_run.py:_restore():2476] restore
+2026-12-15 12:00:58,451 INFO    MainThread:485825 [wandb_run.py:_restore():2482] restore done
+2026-12-15 12:01:00,498 INFO    MainThread:485825 [wandb_run.py:_footer_sync_info():3871] logging synced files
